@@ -29,7 +29,7 @@ All cycle counts were measured with the Cortex-M4 cycle counter (DWT) in the Rel
 - The choice of algorithm hardly affects battery life. In my estimate (40 mW active, 15 µW asleep, values given by the course), over 99 % of the energy goes into the time the board is awake waiting for the next sample.
 - One counting error was a real bug: after waking up, old samples caused a phantom rep. Both algorithms are now reset on wake-up.
 
-**Limitations:** all errors were one rep too many, some probably caused by jerky movements. The test set is small (60 curls), and only bicep curls are supported.
+**Limitations:** all errors were one rep too many, some probably caused by jerky movements. The test set is small (60 curls), and only bicep curls are supported. I recommend always wearing the board in the same orientation, the cable pointing away from you, for best results. 
 
 ## Code
 
@@ -49,7 +49,3 @@ cmake --build --preset Release
 ```
 
 Flash the resulting `rep_counter.elf` with STM32CubeProgrammer or an ST-Link debugger. The firmware expects the STM32 student board used in the course.
-
-## Credits
-
-The project is based on the course template by Philipp Schilk (ETH Zurich). The HAL and CMSIS drivers are by STMicroelectronics and Arm; their licenses are in the `Drivers` folder.
