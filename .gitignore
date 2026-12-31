@@ -1,0 +1,16 @@
+build
+vcpkg-configuration.json
+.vs
+.vscode
+compile_commands.json
+.cache
+cmake_install.cmake
+CMakeFiles
+CMakeCache.txt
+build.ninja
+
+# macOS and IDE files
+.DS_Store
+.settings
+.mxproject
+.clangd
